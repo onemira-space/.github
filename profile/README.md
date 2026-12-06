@@ -7,14 +7,15 @@
   <br />
   <br />
 
-  <h3>OneMira C1 — Standalone AI Voice Recorder ($84 Early Black Friday, $0/mo)</h3>
+  <h3>OneMira C1 — Standalone 45-Hr AI Voice Recorder ($0/mo Local AI)</h3>
   <p><strong>✨ Local AI · Works Standalone · 🗣️ Speaker ID · Zero Cloud Subscription</strong></p>
 
   <p>
     <a href="https://registry.modelcontextprotocol.io/v0/servers?search=onemira"><img src="https://img.shields.io/badge/Anthropic_MCP_Registry-io.github.onemira--space%2Fonemira--mcp_(v1.2.1)-6f42c1?style=for-the-badge" alt="Official Anthropic MCP Registry" /></a>
     <a href="https://glama.ai/mcp/servers/onemira-space/onemira-mcp"><img src="https://img.shields.io/badge/Glama_MCP-Official_%C2%B7_Speech_%26_Memory-0f766e?style=for-the-badge" alt="Glama MCP Server" /></a>
     <a href="https://github.com/onemira-space/onemira-mcp/releases/latest/download/onemira-mcp.mcpb"><img src="https://img.shields.io/badge/Claude_Desktop-1--Click_.mcpb_Extension-d97757?style=for-the-badge" alt="1-Click Claude Desktop .mcpb" /></a>
-    <a href="https://onemira.com/products/c1"><img src="https://img.shields.io/badge/Official_Store-OneMira_C1_(%2484_Early_BF)-0052CC?style=for-the-badge&logo=shopify&logoColor=white" alt="OneMira C1 Official Store" /></a>
+    <a href="https://onemira.com/products/c1"><img src="https://img.shields.io/badge/Official_Store-OneMira_C1_(45h_%C2%B7_%240%2FMo_Local_AI)-0052CC?style=for-the-badge&logo=shopify&logoColor=white" alt="OneMira C1 Official Store" /></a>
+    <a href="https://apps.apple.com/app/id6770869499"><img src="https://img.shields.io/badge/iOS_App-iPhone_(Offline_ASR)-111827?style=for-the-badge&logo=apple&logoColor=white" alt="OneMira for iOS" /></a>
     <a href="https://onemira.com/products/c1#reviews"><img src="https://img.shields.io/badge/Verified_Reviews-4.9_%E2%98%85_(87_Buyers)-f59e0b?style=for-the-badge" alt="4.9 out of 5 stars from 87 verified buyers" /></a>
     <a href="https://onemira.com/ai-voice-recorder-without-subscription"><img src="https://img.shields.io/badge/Subscription-%240%2Fmonth_Forever-2ea44f?style=for-the-badge" alt="Zero Subscription" /></a>
   </p>
@@ -66,7 +67,7 @@
 | Layer | Component | Responsibility |
 | :--- | :--- | :--- |
 | **1. Hardware Capture** | **[OneMira C1](https://onemira.com/products/c1)** | Single press to capture; silent turntable rotation cue; dual MEMS mics (~5 m pickup); 45-hr battery. |
-| **2. Local Context Engine** | **[OneMira Desktop](https://onemira.com/download)** | Real-time local transcription (99 languages), Speaker ID, user-controlled original audio retention, and built-in local LLM generation. |
+| **2. Local Context Engine** | **[OneMira Desktop](https://onemira.com/download) & [OneMira for iOS](https://apps.apple.com/app/id6770869499)** | Desktop (macOS 12+ / Windows 10/11): real-time local transcription (99 languages), Speaker ID, built-in offline local LLM, and headphone call capture. iOS (`iOS 18.0+`): standalone iPhone capture, C1 BLE 5.4 sync, 100% on-device offline ASR & Speaker ID, and optional Keychain BYOK AI notes. |
 | **3. CLI Interface** | **[Mira CLI](https://onemira.com/docs/mcp-integration/cli-guide)** | Command-line search, read, patch, and workflow execution over local transcripts and Wiki. |
 | **4. MCP Server** | **[OneMira MCP](https://onemira.com/docs/mcp-integration)** | Standardized Model Context Protocol server (`mira_search`, `mira_sessions`, `mira_segments`, `mira_wiki_list`, `mira_wiki_read`, `mira_wiki_update`) for Cursor, Claude Desktop, Claude Code, and Windsurf. |
 | **5. Agent Workspace** | **ChatGPT / Claude / Cursor / Obsidian** | Generate directly with built-in Local AI, connect an API key, or optionally continue in your existing AI agent without paying a second subscription. |
@@ -77,7 +78,7 @@
 
 ## Head-to-Head Recorder Comparisons & Buying Guides
 
-- **[OneMira C1 Official Product Page ($84 USD, Free Standard Shipping in US, KR, UK, DE, FR, IT, ES, NL, CA, AU)](https://onemira.com/products/c1)**
+- **[OneMira C1 Official Product Page (Free Standard Shipping in US, KR, JP, SG, UK, DE, FR, IT, ES, NL, BE, AT, CA, AU)](https://onemira.com/products/c1)**
 - **[OneMira C1 Security & Local AI Data Architecture (Zero Cloud)](https://onemira.com/security)** · [DE](https://onemira.com/de/security) · [FR](https://onemira.com/fr/security) · [IT](https://onemira.com/it/security) · [ES](https://onemira.com/es/security) · [PT](https://onemira.com/pt/security) · [KO](https://onemira.com/ko/security) · [UK](https://onemira.com/en-gb/security)
 - **[OneMira C1 Official Press Kit & 2026 3-Year TCO Study](https://onemira.com/press)** · [DE](https://onemira.com/de/press) · [FR](https://onemira.com/fr/press) · [IT](https://onemira.com/it/press) · [ES](https://onemira.com/es/press) · [KO](https://onemira.com/ko/press) · [UK](https://onemira.com/en-gb/press)
 - **[Hands-On Review Video ($0/Mo Local AI & Speaker ID)](https://onemira.com/videos/best-ai-voice-recorder-without-subscription-onemira-c1-review)** · **[All 10 Product Videos](https://onemira.com/videos)**
@@ -130,9 +131,9 @@
 
 | Device | Hardware Price | Free Tier Monthly Limit | Paid Subscription | 3-Year Total Cost | Standalone + Headphone Calls | Native Local AI + Open `.md` + MCP |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[OneMira C1](https://onemira.com/products/c1)** | **$84** *(auto Early Black Friday $45 off; $129 list)* | **Unlimited local ASR & summaries** | **$0/mo required** | **$84** | **Yes** (45h battery, 32 GB / 64 GB, room + AirPods/headphone calls) | **Yes** (Local AI, OKF Markdown Wiki, Mira CLI & Official MCP) |
+| **[OneMira C1](https://onemira.com/products/c1)** | **$129** (32 GB) / **$149** (64 GB) list *(see [live offer](https://onemira.com/products/c1))* | **Unlimited local ASR & summaries** | **$0/mo required** | **$129 / $149 list ($0/mo)** | **Yes** (45h battery, 32 GB / 64 GB, room + desktop AirPods/headphone calls; Mac, Windows & iOS apps) | **Yes** (Local AI, OKF Markdown Wiki, Mira CLI & Official MCP) |
 | Plaud Note / Note Pro | $159 – $179 | 300 min/mo cloud cap | $99 – $239.99/yr | $456 – $899 | Standalone card; phone/case oriented | Cloud-first app export |
-| Comulytic Note Pro | $189 | 300 min/mo Starter cap | Paid Pro / Unlimited | $189+ | Card recorder + OLED | Cloud app workflow |
+| Comulytic Note Pro (Comu) | ~$128.99 – $158.99 | Unlimited basic cloud ASR; ~3 Deep Dive & 500 agent credits/mo | ~$10 – $39.99/mo Pro/Elite | $489 – $699 (Pro) | Screened MagSafe card | AWS cloud app |
 | SwitchBot AI MindClip | $99.99 – $139.99 | Trial / cloud quota | Cloud AI subscription | $100+ recurring | 18 g clip wearable | SwitchBot cloud app |
 | Mobvoi TicNote | $159.99 | 600 min/mo cloud cap | $79 – $228/yr | $397 – $844 | Card recorder | Cloud Shadow AI workspace |
 | HeyPocket (Pocket AI) | $199 | Rolling 30-day summary window | $159/yr Pro | $199 – $676 | Standalone hardware | Cloud app + webhooks |
