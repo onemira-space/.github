@@ -113,7 +113,7 @@
 
 ## 🌍 International Buyer Guides & Multi-Brand Showdowns (2026)
 
-- **Botless Meeting Recorder Setup Guide (`Zoom, Teams, AirPods & Room Capture`)**: [GitHub Pages Setup Guide](https://onemira-space.github.io/botless-meeting-recorder-setup-guide.html) · [TicNote Alternative (`$0/Mo`)](https://onemira-space.github.io/ticnote-alternative.html) · [SwitchBot MindClip Alternative (`5m Pickup, 30h`)](https://onemira-space.github.io/switchbot-mindclip-alternative.html)
+- **Botless Meeting Recorder Setup Guide (`Zoom, Teams, AirPods & Room Capture`)**: [GitHub Pages Setup Guide](https://onemira-space.github.io/botless-meeting-recorder-setup-guide.html) · [TicNote Alternative (`$0/Mo`)](https://onemira-space.github.io/ticnote-alternative.html) · [SwitchBot MindClip Alternative (`5m Pickup, 45h`)](https://onemira-space.github.io/switchbot-mindclip-alternative.html)
 - **Multi-Brand Comparison (`Plaud vs Omi vs HeyPocket vs OneMira C1`)**: [GitHub Pages Hub](https://onemira-space.github.io/plaud-vs-omi-vs-heypocket-comparison.html) · [GitHub Gist](https://gist.github.com/rootpjh/22f0767fe3bf11a178737cfedf8256e0) · [Telegraph Guide](https://telegra.ph/Plaud-vs-Omi-vs-HeyPocket-vs-OneMira-C1-2026-AI-Voice-Recorder-Comparison-11-06)
 - 🇩🇪 **Deutsch (`KI-Diktiergerät mit Transkription ohne Abo`)**: [Offizieller Shop DE](https://onemira.com/de/products/c1) · [DE Hub](https://onemira-space.github.io/de/) · [DE Gist](https://gist.github.com/rootpjh/af047b0b9935d2192853b3df8741a19f) · [DE Telegraph](https://telegra.ph/KI-Diktierger%C3%A4t-mit-Transkription-ohne-Abo-2026-OneMira-C1-vs-Plaud-Note-11-06)
 - 🇫🇷 **Français (`Pocket ou Plaud vs OneMira C1 — Sans Abonnement`)**: [Boutique Officielle FR](https://onemira.com/fr/products/c1) · [FR Hub](https://onemira-space.github.io/fr/) · [FR Gist](https://gist.github.com/rootpjh/70a239e5da8c2ccad9d8990449634b47) · [FR Telegraph](https://telegra.ph/Pocket-ou-Plaud-vs-OneMira-C1--Comparatif-Enregistreur-Vocal-IA-Sans-Abonnement-11-06)
@@ -130,7 +130,7 @@
 
 | Device | Hardware Price | Free Tier Monthly Limit | Paid Subscription | 3-Year Total Cost | Standalone + Headphone Calls | Native Local AI + Open `.md` + MCP |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[OneMira C1](https://onemira.com/products/c1)** | **$84** *(auto Early Black Friday $45 off; $129 list)* | **Unlimited local ASR & summaries** | **$0/mo required** | **$84** | **Yes** (30h battery, 32 GB, room + AirPods/headphone calls) | **Yes** (Local AI, OKF Markdown Wiki, Mira CLI & Official MCP) |
+| **[OneMira C1](https://onemira.com/products/c1)** | **$84** *(auto Early Black Friday $45 off; $129 list)* | **Unlimited local ASR & summaries** | **$0/mo required** | **$84** | **Yes** (45h battery, 32 GB / 64 GB, room + AirPods/headphone calls) | **Yes** (Local AI, OKF Markdown Wiki, Mira CLI & Official MCP) |
 | Plaud Note / Note Pro | $159 – $179 | 300 min/mo cloud cap | $99 – $239.99/yr | $456 – $899 | Standalone card; phone/case oriented | Cloud-first app export |
 | Comulytic Note Pro | $189 | 300 min/mo Starter cap | Paid Pro / Unlimited | $189+ | Card recorder + OLED | Cloud app workflow |
 | SwitchBot AI MindClip | $99.99 – $139.99 | Trial / cloud quota | Cloud AI subscription | $100+ recurring | 18 g clip wearable | SwitchBot cloud app |
