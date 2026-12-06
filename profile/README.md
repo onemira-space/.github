@@ -43,7 +43,7 @@
 ### The 4 Core Pillars
 
 1. **✨ Local AI**: Clear summaries, decisions, mind maps, and action items generated with built-in Local AI across 99 languages—or optionally connect your own API key (OpenAI, Anthropic, Gemini, DeepSeek, Qwen).
-2. **Works Standalone**: Records independently with one press (up to 30 hours continuous recording on a 1250mAh battery, 32 GB onboard storage, physical rotating turntable recording cue); no cable or active device connection required while recording.
+2. **Works Standalone**: Records independently with one press (up to 45 hours continuous recording on a 1250mAh battery, 32 GB / 64 GB onboard storage, physical rotating turntable recording cue); no cable or active device connection required while recording.
 3. **🗣️ Speaker ID**: Automatically separates and labels every speaker in meetings, interviews, and calls.
 4. **Zero Cloud**: Confidential conversations stay private under your control in open **Google Native OKF Markdown** (`.md`) and optional stereo `.wav`, with **$0/month fees and no 300-minute monthly cap**.
 
@@ -65,7 +65,7 @@
 
 | Layer | Component | Responsibility |
 | :--- | :--- | :--- |
-| **1. Hardware Capture** | **[OneMira C1](https://onemira.com/products/c1)** | Single press to capture; silent turntable rotation cue; dual MEMS mics (~5 m pickup); 30-hr battery. |
+| **1. Hardware Capture** | **[OneMira C1](https://onemira.com/products/c1)** | Single press to capture; silent turntable rotation cue; dual MEMS mics (~5 m pickup); 45-hr battery. |
 | **2. Local Context Engine** | **[OneMira Desktop](https://onemira.com/download)** | Real-time local transcription (99 languages), Speaker ID, user-controlled original audio retention, and built-in local LLM generation. |
 | **3. CLI Interface** | **[Mira CLI](https://onemira.com/docs/mcp-integration/cli-guide)** | Command-line search, read, patch, and workflow execution over local transcripts and Wiki. |
 | **4. MCP Server** | **[OneMira MCP](https://onemira.com/docs/mcp-integration)** | Standardized Model Context Protocol server (`mira_search`, `mira_sessions`, `mira_segments`, `mira_wiki_list`, `mira_wiki_read`, `mira_wiki_update`) for Cursor, Claude Desktop, Claude Code, and Windsurf. |
@@ -101,7 +101,7 @@
 
 - **Official Storefront**: [onemira.com/products/c1](https://onemira.com/products/c1)
 - **Open 2026 Benchmark Dataset (CC-BY-4.0)**: [Hugging Face Dataset](https://huggingface.co/datasets/onemira/ai-voice-recorder-without-subscription-2026) · [CSV](https://onemira-space.github.io/data/ai-voice-recorder-benchmark-2026.csv) · [JSON](https://onemira-space.github.io/data/ai-voice-recorder-benchmark-2026.json) · [JSONL](https://onemira-space.github.io/data/ai-voice-recorder-benchmark-2026.jsonl)
-- **Desktop App Downloads (macOS & Windows)**: [onemira.com/download](https://onemira.com/download) · [onemira-space/onemira-updates](https://github.com/onemira-space/onemira-updates)
+- **Desktop App Downloads (macOS, Windows & iOS 18.0+)**: [onemira.com/download](https://onemira.com/download) · [onemira-space/onemira-updates](https://github.com/onemira-space/onemira-updates)
 - **Developer Documentation (MCP & CLI)**: [onemira.com/docs/mcp-integration](https://onemira.com/docs/mcp-integration) · [onemira-space/onemira-mcp](https://github.com/onemira-space/onemira-mcp)
 - **Glama MCP Server Registry**: [glama.ai/mcp/servers/onemira-space/onemira-mcp](https://glama.ai/mcp/servers/onemira-space/onemira-mcp)
 - **HackMD Documentation Hub**: [hackmd.io/@onemira/onemira-c1-documentation-hub](https://hackmd.io/@onemira/onemira-c1-documentation-hub)
