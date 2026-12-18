@@ -33,12 +33,11 @@
 
 ## Why Builders Choose [OneMira C1](https://onemira.com/products/c1)
 
-**[OneMira C1](https://onemira.com/products/c1)** (`4.9 ★ / 5` across `87` verified buyer reviews) is an 85 g sandblasted aluminum, subscription-free AI voice recorder and local context system. Press once to capture in-person meetings, interviews, lectures, or supported Zoom, Microsoft Teams, and Google Meet calls—even while wearing AirPods or Bluetooth headphones, with **no meeting bots** and **$0/month recurring fees**.
+The **[OneMira C1](https://onemira.com/products/c1)** is an 85 g AI voice recorder. Press the top button to record in person without a phone. The circular disc turns while recording. For a computer call with headphones, OneMira Desktop captures microphone and system audio with your permission.
 
 <p align="center">
-  <a href="https://onemira.com/products/c1">
-    <img src="https://cdn.shopify.com/s/files/1/0822/6897/9444/files/onemira-c1-pdp-001_0c685067-f806-4ba2-8c5d-2717ce2097a4.jpg" alt="OneMira C1 Standalone AI Voice Recorder" width="840" />
-  </a>
+  <a href="https://onemira.com/press#media-assets"><img src="onemira-c1-ai-voice-recorder-space-gray.jpg" alt="OneMira C1 AI voice recorder in Space Gray, front view with circular disc" width="320" /></a>
+  <a href="https://onemira.com/press#media-assets"><img src="onemira-c1-ai-voice-recorder-silver-white.png" alt="OneMira C1 AI voice recorder in Silver White, front view with circular disc" width="320" /></a>
 </p>
 
 ### The 4 Core Pillars
